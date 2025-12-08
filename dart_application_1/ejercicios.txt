@@ -1,0 +1,463 @@
+40. Desarrolle un programa que calcule y muestre el monto que debe pagar un suscriptor por concepto
+de consumo de luz eléctrica y servicio de aseo urbano. Dicho monto se calcula multiplicando la
+diferencia de la lectura anterior y la lectura actual por el costo de cada Kilovatio hora, según la
+siguiente escala:
+0 - 100 2.622,00 Bs.
+101 - 300 79,78 Bs. / Kwh
+301 – 500 89,52 Bs. /Kwh
+501 – en adelante 97,95 Bs. / Khw
+41. El gobierno del estado de México desea reforestar un bosque que mide determinado número de
+hectáreas. Si la superficie del terreno excede a 1 millón de metros cuadrados, entonces decidirá
+sembrar de la siguiente manera:
+PORCENTAJE DE LA SUPERFICIE DEL BOSQUE TIPO DE ÁRBOL
+70% Pino
+20% Oyamel
+10% Cedro
+Si la superficie del terreno es menor o igual a un millón de metros cuadrados, entonces decidirá
+sembrar de la siguiente manera:
+PORCENTAJE DE LA SUPERFICIE DEL BOSQUE TIPO DE ÁRBOL
+50% Pino
+30% Oyamel
+20% Cedro
+El gobierno desea saber el número de pinos, oyameles y cedros que tendrá que sembrar en el bosque,
+si se sabe que en 10 metros cuadrados caben 8 pinos, en 15 metros cuadrados caben 15 oyameles y
+
+7
+
+en 18 metros cuadrados caben 10 cedros. También se sabe que una hectárea equivale a 10 mil
+metros cuadrados.
+42. Tomando como base los resultados obtenidos en un laboratorio de análisis clínicos, un médico
+determina si una persona tiene anemia o no, lo cual depende de su nivel de hemoglobina en la
+sangre, de su edad y de su sexo. Si el nivel de hemoglobina que tiene una persona es menor que
+el rango que le corresponde, se determina su resultado como positivo y en caso contrario como
+negativo. La tabla en la que el médico se basa para obtener el resultado es la siguiente:
+EDAD NIVEL DE HEMOGLOBINA
+0 - 1 mes 13 - 26 g%
+Mayor de 1 y menor o igual de 6 meses 10 - 18 g%
+Mayor de 6 y menor o igual de 12 meses 11 - 15 g%
+Mayor de 1 y menor o igual que 5 años 11.5 - 15 g%
+Mayor de 5 y menor o igual que 10 años 12.6 – 15.5 g%
+Mayor de 10 y menor o igual que 15 años 13 - 15.5 g%
+Mujeres mayores de 15 años 12 - 16 g%
+Hombres mayores de 15 años 14 - 18 g%
+Desarrolle un algoritmo que indique, si una persona tiene Anemia o no.
+43. El dueño de una empresa desea planificar las decisiones financieras que tomará en el siguiente
+año. La manera de planificarlas depende de lo siguiente: Si actualmente su capital se encuentra
+con saldo negativo, pedirá un préstamo bancario para que su nuevo saldo sea de $10000. si su
+capital tiene actualmente un saldo positivo pedirá un préstamo bancario para tener un nuevo saldo
+de $20000, pero si su capital tiene actualmente un saldo superior a los $20000 no pedirá ningún
+préstamo.
+Posteriormente repartirá su presupuesto de la siguiente manera:
+$5000 para equipo de cómputo
+$2000 para mobiliario y del resto la mitad será para la compra de insumos y la otra para
+otorgar incentivos al personal.
+Desplegar qué cantidades se destinarán para la compra de insumos e incentivos al personal y, en caso
+de que fuera necesario, a cuánto ascendería la cantidad que se pediría al banco.
+44. Una persona desea iniciar un negocio, para lo cual piensa verificar cuánto dinero le prestaría el
+banco por hipotecar su casa. Tiene una cuenta bancaria, pero no quiere disponer de ella a menos
+que el monto por hipotecar su casa sea muy pequeño. Si el monto de la hipoteca es menor que
+$1.000.000 entonces invertirá el 50% de la inversión total, y un socio invertirá el otro 50%. Si el
+monto de la hipoteca es de $1.000.000 o más, entonces invertirá el monto total de la hipoteca y el
+
+8
+
+resto del dinero que se necesite para cubrir la inversión total se repartirá a partes iguales entre el
+socio y él.
+45. Confeccionar un algoritmo que permita resolver una ecuación de segundo grado, de la forma:
+AX2+BX+C = 0, sabiendo que el discriminante (D) se calcula con la fórmula: D= Bˆ2­4*A*C. El valor
+obtenido se evalúa y se aplica la fórmula correspondiente, según muestra la siguiente tabla:
+Valor del discriminante Fórmula a utilizar
+Si D = 0 entonces X1 = X2 = -B/(2*a)
+Si D > 0 entonces X1 = (-B + SQRT(Bˆ2­4*A*C))/(2*A)
+
+NÚMERO DETERMINADO DE ITERACIONES.
+46. Sea N y K dos enteros positivos, con K < N. Se desea escribir un programa que escriba el valor de
+N,N-1,N-2,..., y así sucesivamente hasta llegar al valor de K.
+47. Escriba un programa que imprima todos los enteros positivos impares menores que 100
+omitiéndose aquellos que sean divisibles por 7.
+48. Escriba un algoritmo para producir una tabla de conversión de temperatura para convertir valores
+en grados Fahrenheit a su equivalente en grados Celsius, grados Kelvin y grados Rankine.
+Las ecuaciones de conversión son:
+C = 5(F-32) / 9
+R = F + 459.67
+K = C + 273.15
+Donde F = temperatura en grados Fahrenheit
+C = temperatura en grados Celsius
+R = temperatura en grados Rankine
+K = temperatura en grados Kelvin
+Haga que el programa imprima encabezados para cada columna en la tabla.
+Datos muestra:
+de 28 a 54 oF en intervalos de 1 oF
+de 450 a 950 oF en intervalos de 50 oF
+de –50 a 250 oF en intervalos de 10 oF
+
+49. 100 personas presentaron una prueba constituida por 3 preguntas. Se requiere desarrollar un
+algoritmo o programa que permita determinar la cantidad de personas que respondieron:
+
+9
+
+a. correctamente las tres preguntas.
+b. Correctamente solamente la primera y la segunda pregunta.
+c. Correctamente solamente la primera y la tercera pregunta.
+d. Correctamente solamente la segunda y la tercera pregunta.
+e. Correctamente la primera pregunta por lo menos.
+f. Correctamente la segunda pregunta por lo menos.
+g. Correctamente la tercera pregunta por lo menos.
+h. Además, cuántos no respondieron correctamente ninguna pregunta.
+50. Desarrolle un algoritmo o programa que permita calcular y mostrar la suma de todos los números
+pares comprendidos entre 97 y 1003. Respuesta: 249150
+51. Calcular el término doceavo y la suma de los doce primeros términos de la sucesión: 6, 11, 16, 21.
+Respuesta: a12=61, suma=402.
+52. Una persona debe realizar un muestreo con 100 personas para determinar el promedio de peso de
+los niños, jóvenes, adultos y viejos que existen en su zona habitacional. Para ello, conforme
+encuentra a las personas introduce los datos a su computadora, la cual mediante un programa las
+clasifica y despliega los cuatro promedios que la persona requiere. Las categorías se trabajan de
+acuerdo a la siguiente tabla:
+
+53. Una empresa requiere realizar el cálculo de la nómina semanal de un conjunto M de empleados; para
+ello dispone que los datos de entrada son: nombre, nacionalidad (V o E), edad, tipo de empleado
+(1,2,3) y número de horas trabajadas. Con esta información se desea calcular e imprimir:
+a. Sueldo básico o bruto. Considere para ello que el pago por hora depende del tipo de
+empleado, según la siguiente distribución:
+• Si el tipo empleado es 1 Bs. 5000
+• Si el tipo empleado es 2 Bs. 10000
+• Si el tipo empleado es 3 Bs. 15000
+b. Seguro Social, que corresponde al 3% del Sueldo Básico, si éste último es mayor a 100000.
+c. Total, de venezolanos por tipo de empleado.
+d. Total, de Extranjeros cuya edad es impar.
+e. Promedio de edad de todos los empleados.
+f. Total, general a pagar en sueldos.
+54. Un investigador acaba de aplicar 64 cuestionarios de 23 preguntas cada uno; donde cada pregunta
+permite escoger entre 1 y 5, a un grupo de personas que constituyen su población. Se desea que
+elabore un Programa, para ayudar al Investigador a procesar toda la información recopilada, para
+ello tome en cuenta lo siguiente: necesita calcular el promedio de cada instrumento o escala para lo
+cual es necesaria la fórmula: PT/NT, donde PT representa el total de puntos de cada cuestionario que
+
+1
+0
+
+resulta de sumar los valores que el encuestado, encerró entre un círculo y NT es el total de preguntas
+del instrumento. Estos valores se deben acumular, para al final calcular y mostrar lo siguiente:
+a. La media o promedio de todos los cuestionarios (promedio general).
+b. El promedio más alto obtenido y número de instrumento a que corresponde.
+c. El promedio más bajo obtenido y número de instrumento a que corresponde.
+d. Porcentaje de cuestionarios que obtuvieron un promedio inferior a 3, respecto a los que tuvieron un
+promedio superior a 4.
+e. Porcentaje de cuestionarios que obtuvieron un promedio entre 4.5 y 5 respecto al total procesado.
+NÚMERO INDETERMINADO DE ITERACIONES.
+55. Calcule e imprima el número de términos necesarios para que el valor de la siguiente sumatoria se
+aproxime los más cercanamente a 1000 sin que lo exceda: ∑((k∧2+1)/k), donde k=1,2,3,4,...
+56. Efectuar la división de dos números enteros, utilizando el método de las restas sucesivas. Observe
+el siguiente ejemplo:
+a. Dividir 8 entre 2
+b. 8 – 2 = 6
+c. 6 – 2 = 4 número de restas efectuadas es igual al cociente =4
+d. 4 – 2 = 2
+e. 2 – 2 = 0 resto de la división
+57. Para calcular la raíz cuadrada de un número N positivo, Herón de Alejandría ideó la siguiente fórmula:
+RN = (X + N / X) /2, donde RN es la raíz de N y se calcula hasta cuando la diferencia entre X y RN es
+menor que 0.000001; tomando X el valor de RN en cada iteración. Se debe leer el número y asegurar
+que es positivo. Se puede iniciar el cálculo dándole a X el valor 0.1.
+58. Muchos bancos y cajas de ahorro calculan los intereses de las cantidades depositadas por los clientes
+diariamente con base en las siguientes premisas: un capital de $1000, con una tasa de interés del
+6%, renta un interés en un día de 0.06 multiplicado por 1000 y dividido por 365. Esta operación
+producirá $0.16 de interés y el capital acumulado será 1000,16. El interés para el segundo día se
+calculará multiplicando 0.06 por 1000 y dividiendo el resultado por 365. Diseñar un programa que
+reciba tres entradas: el capital a depositar, la tasa de interés y la duración del depósito en semanas
+y calcule el capital total acumulado al final del período de tiempo especificado.
+59. Desarrolle un programa que capture las notas del primer parcial de Matemática, Programación
+e inglés de un grupo indeterminado de alumnos y calcule e imprima:
+a. Nota menor de Programación.
+b. Porcentaje de alumnos que no presentaron el examen de inglés, respecto a los que sí
+presentaron.
+c. Número de alumnos que aprobaron todas las materias.
+d. Promedio general en Programación.
+e. Porcentaje de alumnos que reprobaron Matemática, respecto al total de alumnos que
+presentaron el examen de matemática.
+
+1
+1
+
+60. Una empresa está interesada en automatizar el proceso anual de cálculo de intereses de mora y de
+descuentos en el cobro de las facturas de los clientes a crédito. Para ello la empresa utiliza los
+siguientes criterios:
+a. Si la factura se paga se paga 60 días después de haber realizado la compra se cobra un
+interés de mora del 8% sobre el monto de la factura.
+b. Si la factura se paga entre 31 y 59 días después de haber realizado la compra se cobra un
+interés de mora del 6% sobre el monto de la factura.
+c. Si la factura se paga antes de los 15 días de haber realizado la compra se hace un descuento
+del 2% sobre el monto de la factura.
+
+Realice un algoritmo que lea los datos de las facturas por pantalla e imprima para cada factura el
+número, nombre del cliente, el monto a cancelar, el monto a pagar por interés de mora y monto
+descontado por pronto pago.
+Los datos de cada factura son: Número de factura (num-fac), nombre del cliente (num-cli), monto de
+la factura (mon-fac), fecha de compra (fec-com) y fecha de pago (fec-pag).
+61. Diseñe un algoritmo o programa que permita calcular la multiplicación de dos números, utilizando el
+método de la multiplicación Rusa, el cual consiste en multiplicar por dos el multiplicando y dividir
+entre dos el multiplicador hasta que el multiplicador tome el valor 1. Durante este proceso, se deben
+sumar todos los multiplicandos correspondientes a multiplicadores impares y este resultado es el de
+la multiplicación. Ejemplo:
+a. 25 x 7 = 175 (multiplicador = 25, multiplicando = 7)
+b. 25 7
+c. 12 14
+d. 6 28 suma= 7 + 56 + 112 = 175
+e. 3 56
+f. 1 112
+62. Para cada una de las empresas del País se tienen como datos: actividad, localización y número de
+trabajadores. La actividad y la localización, se codifican de la siguiente forma:
+
+Desarrolle un algoritmo / programa que calcule y muestre:
+i. Porcentaje de empresas agrícolas del País.
+ii. Porcentaje de empresas mineras del sur respecto al total de empresas que realizan
+esa actividad.
+iii. Promedio de trabajadores de las empresas de cada tipo de actividad. iv.
+Localización con mayor número de empresas industriales.
+
+63. En una encuesta de alumnos se tomaron los siguientes datos: edad, sexo, estado civil, y especialidad
+que cursa. La empresa encuestadora, desea generar las siguientes estadísticas:
+
+1
+2
+
+a. Promedio de edad de las mujeres.
+b. Promedio de edad de los hombres.
+c. Cantidad de hombres y de mujeres encuestados.
+d. Porcentaje de personas para cada uno de los tipos de estado civil, respecto al total.
+e. Cantidad de alumnos por especialidad y porcentaje que representan.
+f. Porcentaje de mujeres adultas, tomando en cuenta que los adultos son los que tienen más
+de 21 años.
+g. Porcentaje de hombres jóvenes, tomando en cuenta que estos son los que tienen menos
+de 21 años, pero más de 17.
+h. Cantidad de hombres solteros y cantidad de mujeres solteras.
+64. Dada la siguiente serie: 1 + 1⁄2 + 1⁄4 + 1/8 + 1/16 + 1/32 + ... Desarrolle un algoritmo o programa que
+determine el número de términos necesarios para obtener la suma que más se aproxime al valor de
+1.99. Se debe imprimir el número de términos y el valor de la suma cuando cumpla la condición
+mencionada antes.
+65. Calcular el sueldo neto de los trabajadores de una compañía sabiendo que este depende de los
+siguientes datos:
+• sueldo básico mensual 100000 si es obrero
+• sueldo básico mensual 165500 si es administrativo
+• sueldo básico mensual 250000 si es ejecutivo Las asignaciones y deducciones son:
+• aporte por cada hijo hasta 5 hijos 10% del sueldo básico
+• aporte por asistencia superior al 95% de los 30 días del mes 5% del sueldo básico.
+• Deducción del 10% del sueldo básico para la caja de ahorros.
+• Deducción para el seguro social 2% del sueldo básico
+Por cada empleado debe salir un registro con el nombre y cédula, sueldo básico, aporte a la Caja de
+Ahorros, seguro social y sueldo neto.
+
+66. Una aerolínea está interesada en diseñar un software que le permita calcular y acumular los montos
+a pagar por equipaje para cada uno de sus vuelos. El algoritmo debe procesar todos los vuelos del
+día con sus respectivos pasajeros y maletas, las cuales están identificadas por un código. Las tarifas
+por kilogramos se muestran en la siguiente tabla:
+PESOS TARIFA POR Kgs.
+1 a 3 Kgs. 0
+3.01 a 6 Kgs 600
+6.01 a 9 Kgs 1200
+9.01 a 12 Kgs 1500
+12.01 a 15 Kgs 2000
+más de 15 Kgs. 2500
+
+Se quiere un algoritmo en seudocódigo o diagrama estructurado que permita:
+
+i. Imprimir por pasajero el número de vuelo, el código de abordo, el nombre, el total
+de kilogramos del equipaje con su respectivo monto a pagar.
+ii. Imprimir por pasajero el número de vuelo, el nombre y el código de la maleta con
+mayor peso.
+
+1
+3
+
+iii. Imprimir para cada vuelo el número de vuelo, el código de abordo, el nombre y el
+peso total para el pasajero con mayor y menor peso total del equipaje.
+iv. Imprimir para cada vuelo el número de vuelo y el monto total cancelado por
+equipaje.
+v. Imprimir el porcentaje de pasajeros que no pagaron por equipaje.
+
+NOTA: No se podrán utilizar vectores ni matrices.
+67. Una persona adquiere una deuda de Bs. 12775, la cual cancela mediante pagos de montos crecientes
+de los cuales el primero es por Bs. 100 y además la diferencia de dos pagos consecutivos es Bs. 125.
+Determinar el número de pagos que realiza la persona así como el monto del último pago. Muestre
+en pantalla una tabla con el monto de cada pago y el monto pendiente por cancelar. Respuesta:
+número pagos = 14, monto del último = 1725.
+68.Un número se dice que es perfecto si la suma de sus divisores excepto él mismo es igual a dicho
+número. Ejemplo: 6 es un número perfecto ya que sus divisores: 1 + 2 + 3 suman seis. Diseñe un
+algoritmo o programa que imprima los tres primeros números perfectos.
+69. Dos números A y B son amigos, cuando la suma de los divisores menores que A es igual a B, al mismo
+tiempo cuando la suma de los divisores menores que B es igual a A. Los dos menores números amigos
+son 220 y 284, debido a que:
+a. divisores de 220 1+2+4+5+10+11+20+22+44+45+110 = 284
+b. divisores de 284 1+2+4+71+142 = 220
+c. los siguientes pares de amigos son: 1184 y 1210; 2620 y 2924; 5020 y 5564, etc.
+70. Una estación climática proporciona un par de temperaturas diarias (máx, min), el rango normal de
+temperatura es entre 14 y 30 ° C. La pareja fin de temperaturas es 0,0. Se pide determinar:
+g. El número de días cuyas temperaturas se han proporcionado.
+h. Las medias máxima y mínima.
+i. Número de errores que ingresaron (temperaturas fuera de rango).
+j. Porcentaje que representan los errores ingresados.
+71. La UNICEF desea obtener información estadística sobre los orfanatorios ubicados dentro de la
+República y sobre los niños huérfanos internados en esos orfanatorios. Por cada niño se conoce:
+sexo, edad, nombre del orfanatorio y estado de la República al que pertenece el Orfanatorio. Escriba
+un Programa para calcular y mostrar lo siguiente:
+a. Porcentaje de huérfanos del Estado Táchira y del Distrito Capital respecto al total del País.
+b. Número de huérfanos en cada grupo. Los grupos se definen según la Edad:
+Grupo 1: menores de 1 año
+Grupo 2: edad comprendida entre 1 y 3 años
+Grupo 3: edad comprendida entre 4 y 6 años
+Grupo 4: mayores de 6 años
+c. Cantidad de niños y niñas y porcentaje que representa cada uno.
+72.Conociendo la masa y distancia de dos cuerpos se puede determinar la Fuerza de atracción que se
+ejerce entre ambos. Se desea determinar las fuerzas de atracción ejercida entre la tierra y diversos
+
+1
+4
+
+satélites ubicados a distintas alturas. Para lo cual la NASA le ha solicitado a usted construir un
+programa que responda a los siguientes requerimientos:
+a) Cuál es la mayor y menor fuerza de atracción ejercida por los satélites en estudio
+b) La fuerza de atracción promedio ejercida por los satélites en estudio
+c) La mayor masa de todos los satélites estudiados
+d) La masa promedio de los satélites
+e) La menor y mayor altura de los satélites
+La fórmula para determinar la Fuerza de atracción es:
+
+F = G m M
+r
+2
+
+donde:
+m: masa satélite;
+M: Masa tierra (5,97 * 10 24 Kg);
+r: distancia de los cuerpos;
+G: Constante Gravitatoria (6,67259 * 10-11 N*m2
+)
+Kg2
+
+Considere la siguiente muestra para realizar la prueba del Programa:
+Satélite País Masa Altura
+Kg. Mts
+Canada 1 Canadá 8.300 31.200.000
+Alfa 1 Chile 5.500 36.000.000
+Boby 4 EE.UU. 12.000 33.450.000
+Che 3 Argentina 3.350 34.200.000
+
+ANIDAMIENTOS.
+73. Un banco está interesado en diseñar un software que le permita calcular y generar ciertos listados
+sobre las deudas de sus clientes a créditos. El algoritmo debe procesar para cada estado y sus
+agencias los clientes con pagarés pendientes a una fecha (dd/mm/aaaa) dad y generar los recibos
+correspondientes para ser enviados a los clientes. Cada estado, agencia y cliente es identificado por
+un código. Los pagarés tienen una fecha de vencimiento (dd/mm/aaaa), un monto a pagar y un
+número que lo identifica; un cliente debe tener más que un pagaré.
+Se quiere un algoritmo o programa que permita:
+• Imprimir un recibo para cada cliente cuyo encabezado es su código, nombre, dirección,
+código de estado y código de agencia. El detalle del recibo contendrá un número del pagaré,
+la fecha de vencimiento y el monto del pagaré. Al final del recibo debe colocar la cantidad
+de pagares pendientes y el monto total pendiente.
+• Imprimir por agencia su código, estado, la cantidad de clientes con pagares pendientes,
+monto total adeudado y el código de cliente con mayor deuda.
+
+1
+5
+
+• Imprimir por estado su código, el monto total adeudado en el estado y el código de agencia
+con menor y mayor monto adeudado.
+• Calcular e imprimir el monto promedio adeudado en razón de los montos máximos
+adeudados por las agencias a nivel nacional.
+
+NOTA: Los cálculos se deben realizar en función de una fecha dada. No se podrán utilizar vectores
+ni matrices.
+74. La bloquera “El Milagro” es una pequeña empresa dedicada a la fabricación de bloques de cemento
+para construcción. Actualmente cuenta con una plantilla de obreros, cada uno de los cuales tiene un
+número X de unidades a producir por semana. La secretaria registra, cada día, el número de bloques
+que produjo cada obrero, para totalizar el sábado lo producido en la semana. De cada obrero se
+conoce: nombre y cantidad de unidades producidas por día. Desarrolle un programa, que calcule y
+muestre:
+• Por obrero:
+o Nombre
+o Total, producido en la semana.
+o Porcentaje que representa la producción semanal, respecto al límite
+establecido.
+• En general:
+o Porcentaje de obreros que alcanzaron o superaron el número de unidades
+producidas establecidas.
+o Nombre del obrero que más produjo y cantidad producida.
+o Promedio de producción de la bloquera en la semana.
+
+75. Cinco miembros de un club contra la obesidad desean saber cuánto han bajado o subido de peso
+desde la última vez que se reunieron. Para esto se debe realizar un ritual de pesaje en donde cada
+uno se pesa en diez básculas distintas para así tener el promedio más exacto de su peso. Si existe
+diferencia positiva entre este promedio de peso y el peso de la última vez que se reunieron, significa
+que subieron de peso. Pero si la diferencia es negativa, significa que bajaron. Lo que el problema
+requiere es que por cada persona se imprima un mensaje que diga SUBIO ó BAJO y la cantidad de
+kilos que subió o bajó de peso.
+76. Se desea obtener el promedio de g grupos que están en un mismo año escolar, siendo que cada
+grupo puede tener n alumnos que cada alumno puede llevar m materias y que en todas las materias
+se promedian tres calificaciones para obtener el promedio de la materia. Lo que se desea es mostrar
+el promedio de los grupos, el promedio de cada grupo y el promedio de cada alumno.
+77. Desarrolle un algoritmo o programa que partiendo de la cantidad de habitantes que tiene cada uno
+de los M municipios de los 5 principales Estados del País, calcule y muestre:
+a. Estado con mayor población (nombre y cantidad),
+b. Estado con menor población (nombre y cantidad),
+c. Porcentaje que representan el total de los habitantes de los 5 Estados, respecto al total del
+País y
+d. Promedio de habitantes por Estado.
+78. Una empresa comercializadora de productos cerámicos con sucursales y puntos de venta a nivel
+nacional está interesada en desarrollar un software que le permita controlar sus ventas. Cada
+sucursal posee un monto de venta esperado el cual debe cubrir y tiene asignados varios puntos de
+venta, los cuales debe controlar. La sucursal es identificada con un código entero positivo de dos
+
+1
+6
+
+dígitos y los puntos de venta por un código entero positivo de cuatro dígitos, en el cual los dos
+primeros dígitos corresponden al código de la sucursal a la cual reporta. Los productos
+comercializados por la empresa son identificados por un código que va del 1 al 3, el PVP de cada uno
+es dado como constante y todos los puntos de venta, venden los 3 tipos de productos. El 10% de las
+ventas brutas de cada punto de venta es repartido entre los vendedores de la misma en forma
+equitativa como comisión de venta. Se requiere que desarrolle un programa que responda a lo
+siguiente:
+• Imprimir por punto de venta: su código, las unidades vendidas, el monto neto de la venta,
+el monto pagado por comisión a los vendedores y el código del producto con menor número
+de unidades vendidas.
+• Calcular y mostrar por sucursal su código, descripción, el monto total vendido, el porcentaje
+de venta alcanzado en función de lo esperado y el código y monto del punto de venta que
+más pagó por comisión de venta.
+• Calcular y mostrar el porcentaje de las sucursales que alcanzaron el monto de venta
+esperado.
+
+79. Una pequeña Librería de la Ciudad desea controlar los datos de los diferentes autores cuyos libros
+están a la venta. Cada autor ha escrito diversos libros, pudiendo estos ser clasificados de acuerdo al
+género: ciencia ficción, romance, acción, terror, novela, autoayuda y académico. Para cada texto se
+conoce: código, género y número de páginas. Escriba un programa, que permita calcular y mostrar:
+• Por autor:
+ Apellido
+ Total, de páginas escritas o Código del libro con mayor número de páginas y
+cantidad de páginas.
+
+• En General:
+ Porcentaje de libros de ciencia ficción, respecto al total de libros.
+ Cantidad de libros de ciencia ficción y romance que hay en existencia.
+ Apellido del autor con mayor cantidad de libros escritos y cantidad de libros
+escritos.
+
+80. La Oficina Central de Estadística e Informática (OCEI) desea conocer cierta información sobre la
+situación actual del país en cuanto a los niveles actuales de desempleo, analfabetismo y del potencial
+de profesionales existentes en Venezuela. Los Estados son identificados por un código entero
+positivo de dos (02) dígitos significativos. Las ciudades mediante un código de cuatro (04) dígitos
+significativos, de los cuales los dos últimos dígitos corresponden al Estado al cual pertenecen. Los
+municipios se identifican con un código de cuatro (06) dígitos significativos, de los cuales los primeros
+dígitos corresponden al código de Estado y los dos siguientes dígitos a los dos primeros dígitos del
+código de la ciudad en la cual están ubicados. Los datos fueron tomados de personas mayores de 18
+años y los mismos son los siguientes: edad; nivel de educación (N: ninguna, B: básica, S: secundaria,
+P: profesional); situación actual (D: desempleado, E: empleado). Se requiere que desarrolle un
+programa que cumpla con lo siguiente:
+• Determinar e imprimir por municipio el código y la cantidad de personas con las siguientes
+características: desempleado, sin ningún nivel de educación y mayores de 25 años.
+
+1
+7
+
+• Calcular e imprimir el código de las ciudades cuyas personas establecidas en la parte anterior sean
+más del 50%.
+• Calcular e imprimir el código del Estado con mayor porcentaje de profesionales desempleados.
+
